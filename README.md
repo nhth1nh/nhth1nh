@@ -62,7 +62,7 @@
 | [portal](https://github.com/axonivy-market/portal) | 361 | 166 |
 | [mobileapp](https://github.com/axonivy-market/mobileapp) | 25 | 17 |
 | [smart-workflow](https://github.com/axonivy-market/smart-workflow) | 11 | 9 |
-| **[langchain4j](https://github.com/langchain4j/langchain4j)** ★13.4k | 2 | 1 |
+| **[langchain4j](https://github.com/langchain4j/langchain4j)** ★13.5k | 2 | 1 |
 | [vscode-designer](https://github.com/axonivy/vscode-designer) | 1 | 1 |
 | [ai-assistant](https://github.com/axonivy-market/ai-assistant) | 1 | 0 |
 | [axonivy-express](https://github.com/axonivy-market/axonivy-express) | 1 | 0 |
